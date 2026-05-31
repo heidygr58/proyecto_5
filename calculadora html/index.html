@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel = "stylesheet" href="style.css">
+    <title>Calculadora</title>
+</head>
+<body>
+    <div class="container">
+        <h1>Mi Calculadora</h1>
+
+        <div class="display">
+            <input type="text" id="resultado" readonly>
+        </div>
+
+        <div class="botones">
+
+            <button class="operador" onclick="limpiarPantalla()">C</button>
+            <button class="operador" onclick="borrarUltimo()">←</button>
+            <button class="operador" onclick="porcentaje()">%</button>
+            <button class="operador" onclick="agregarDato('/')">/</button>
+
+            <button class="numero" onclick="agregarDato('7')">7</button>
+            <button class="numero" onclick="agregarDato('8')">8</button>
+            <button class="numero" onclick="agregarDato('9')">9</button>
+            <button class="operador" onclick="agregarDato('x')">x</button>
+
+            <button class="numero" onclick="agregarDato('4')">4</button>
+            <button class="numero" onclick="agregarDato('5')">5</button>
+            <button class="numero" onclick="agregarDato('6')">6</button>
+            <button class="operador" onclick="agregarDato('-')">-</button>
+
+            <button class="numero" onclick="agregarDato('1')">1</button>
+            <button class="numero" onclick="agregarDato('2')">2</button>
+            <button class="numero" onclick="agregarDato('3')">3</button>
+            <button class="operador" onclick="agregarDato('+')">+</button>
+
+            <button class="numero" onclick="agregarDato('0')">0</button>
+            <button class="numero" onclick="agregarDato('.')">.</button>
+            <button class="operador" onclick="calcularResultado()">=</button>
+
+        </div>
+    </div>
+
+    <script src="scripts.js"></script>
+    
+</body>
+</html>

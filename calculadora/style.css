@@ -1,0 +1,124 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body{
+    background: url(img/fondo.jpg) no-repeat center center/cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Oscurece la imagen */
+body::before{
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.55);
+    z-index: 1;
+}
+
+/* Calculadora */
+.container{
+    position: relative;
+    z-index: 2;
+    background: rgba(255,255,255,0.15);
+    backdrop-filter: blur(12px);
+    padding: 25px;
+    border-radius: 20px;
+    width: 350px;
+    border: 1px solid rgba(255,255,255,0.2);
+    box-shadow: 0 0 25px rgba(162,89,255,0.4), 0 0 50px rgba(162,89,255,0.2);
+}
+
+h1{
+    text-align: center;
+    color: white;
+    font-size: 32px;
+    margin-bottom: 20px;
+    text-shadow: 0 0 10px #b366ff;
+}
+
+/* Pantalla */
+.display{
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+
+.display input{
+    width: 100%;
+    height: 70px;
+    background: rgba(255,255,255,0.15);
+    border: none;
+    border-radius: 15px;
+    color: white;
+    font-size: 38px;
+    text-align: right;
+    padding-right: 15px;
+    box-shadow: inset 0 0 10px rgba(0,0,0,0.3);
+}
+
+/* Botones */
+.botones{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 10px;
+}
+
+button{
+    border: none;
+    height: 55px;
+    border-radius: 12px;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+/* Numeros */
+.numero{
+    background: #ecf0f1;
+    color: #2c3e50;
+}
+
+/* Operadores */
+.operador{
+    background: #9b59b6;
+    color: white;
+}
+
+/* Hover */
+.numero:hover{
+    background: #ffffff;
+    transform: translateY(-3px);
+    box-shadow:0 0 20px #9b59b6, 0 0 40px #9b59b6, 0 0 60px #9b59b6;
+}
+
+.operador:hover{
+    background: #8e44ad;
+    transform: translateY(-3px);
+    box-shadow: 0 0 20px white, 0 0 40px white, 0 0 60px white;
+}
+
+/* Efecto al presionar */
+button:active{
+    transform: scale(0.95);
+}
+
+/* Botón igual */
+.botones button:last-child{
+    grid-column: span 2;
+    background: linear-gradient(135deg,#00c6ff,#0072ff);
+    color: white;
+}
+
+.botones button:last-child:hover{
+    background: linear-gradient(135deg,#00d4ff,#005eff);
+    transform: translateY(-3px);
+    box-shadow: 0 0 20px white,0 0 40px white,0 0 60px white;
+}
